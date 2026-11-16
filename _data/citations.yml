@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-04'
+  last_updated: '2026-11-16'
 papers:
   GqijLfkAAAAJ:3fE2CSJIrl8C:
     citations: null
@@ -30,6 +30,6 @@ papers:
     title: Method, device and system for real-time synthetic speech detection in a resource-constrained environment
     year: '2026'
   GqijLfkAAAAJ:ufrVoPGSRksC:
-    citations: 27
+    citations: 28
     title: 'Trident of poseidon: A generalized approach for detecting deepfake voices'
     year: '2024'
