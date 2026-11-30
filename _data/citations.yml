@@ -1,16 +1,16 @@
 metadata:
-  last_updated: '2026-11-16'
+  last_updated: '2026-11-30'
 papers:
   GqijLfkAAAAJ:3fE2CSJIrl8C:
     citations: null
     title: Early-Reflection Wiener Filter and Spectral Subtraction for Replay-Resilient Audio Deepfake Detection
     year: '2026'
   GqijLfkAAAAJ:5nxA0vEk-isC:
-    citations: 1
+    citations: 2
     title: Dynamic Noise-Aware Multi Lora Framework Towards Real-World Audio Deepfake Detection
     year: '2026'
   GqijLfkAAAAJ:8k81kl-MbHgC:
-    citations: null
+    citations: 1
     title: 'Robust SASV System in Real-World Scenarios: A Fusion Approach for the WildSpoof Challenge'
     year: '2026'
   GqijLfkAAAAJ:KlAtU1dfN6UC:
@@ -21,6 +21,10 @@ papers:
     citations: 5
     title: Towards real-time audio deepfake detection in resource-limited environments
     year: '2024'
+  GqijLfkAAAAJ:Zph67rFs4hoC:
+    citations: null
+    title: Multi-Duration Training for Short-Duration Audio Deepfake Detection
+    year: '2026'
   GqijLfkAAAAJ:hqOjcs7Dif8C:
     citations: 6
     title: 'Defending speaker verification against deepfake: A multi-step approach'
@@ -30,6 +34,6 @@ papers:
     title: Method, device and system for real-time synthetic speech detection in a resource-constrained environment
     year: '2026'
   GqijLfkAAAAJ:ufrVoPGSRksC:
-    citations: 28
+    citations: 29
     title: 'Trident of poseidon: A generalized approach for detecting deepfake voices'
     year: '2024'
