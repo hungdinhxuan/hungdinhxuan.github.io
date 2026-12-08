@@ -16,7 +16,7 @@ cv:
     Education:
       - institution: Soongsil University
         location: Seoul, Korea
-        area: Performance Optimization for On-Device Audio Deepfake Detection
+        area: ""
         degree: "Master of Science (M.Sc.)"
         start_date: "2023"
         end_date: "2025"
@@ -25,7 +25,7 @@ cv:
 
       - institution: University of Information Technology - VNUHCM
         location: Ho Chi Minh City, Vietnam
-        area: Engineering
+        area: ""
         degree: "Bachelor of Engineering (B.Eng.)"
         start_date: "2018"
         end_date: "2023"
