@@ -50,6 +50,26 @@ cv:
           - Built software systems using Python, C#, JavaScript, SQL, and web technologies.
 
     Publications:
+      - title: Multi-Duration Training for Short-Duration Audio Deepfake Detection
+        authors:
+          - "**Hung Dinh-Xuan**"
+          - Thien An Nguyen
+          - Thien-Phuc Doan
+          - Souhwan Jung
+        journal: IEEE Access
+        date: 2026
+        url: https://doi.org/10.1109/ACCESS.2026.3757176
+
+      - title: Early-Reflection Wiener Filter and Spectral Subtraction for Replay-Resilient Audio Deepfake Detection
+        authors:
+          - Thien An Nguyen
+          - "**Hung Dinh-Xuan**"
+          - Thien-Phuc Doan
+          - Souhwan Jung
+        journal: IEEE Access
+        date: 2026
+        url: https://doi.org/10.1109/ACCESS.2026.3732510
+
       - title: "Robust SASV System in Real-World Scenarios: A Fusion Approach for the WildSpoof Challenge"
         authors:
           - "**Hung Dinh-Xuan**"
@@ -60,8 +80,8 @@ cv:
           - Seongwook Ham
           - Thien-Phuc Doan
           - Souhwan Jung
-        publisher: ICASSP 2026
-        releaseDate: "2026"
+        journal: ICASSP 2026
+        date: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11461701
 
       - title: "Dynamic Noise-Aware Multi Lora Framework Towards Real-World Audio Deepfake Detection"
@@ -70,9 +90,27 @@ cv:
           - "**Hung Dinh-Xuan**"
           - Thien-Phuc Doan
           - Souhwan Jung
-        publisher: ICASSP 2026
-        releaseDate: "2026"
+        journal: ICASSP 2026
+        date: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11463424
+
+      - title: Method, device and system for real-time synthetic speech detection in a resource-constrained environment
+        authors:
+          - Souhwan Jung
+          - Kihun Hong
+          - "**Xuan Hung Dinh**"
+        journal: US patent 12,763,079 B2 (application 18/817,317)
+        date: 2026
+        url: https://patentsgazette.uspto.gov/week41/OG/html/1551-2/US12763079-20261013.html
+
+      - title: Method, device and system for real-time synthetic speech detection in a resource-constrained environment
+        authors:
+          - Souhwan Jung
+          - Kihun Hong
+          - "**Xuan Hung Dinh**"
+        journal: Korean patent application KR20260023259A
+        date: 2026
+        url: https://patents.google.com/patent/KR20260023259A/en
 
       - title: "Defending Speaker Verification Against Deepfake: A Multi-Step Approach"
         authors:
@@ -82,8 +120,8 @@ cv:
           - Woongjae Lee
           - SeongKyu Han
           - Souhwan Jung
-        publisher: 3D-Sec 2025
-        releaseDate: "2025"
+        journal: 3D-Sec 2025
+        date: 2025
         url: https://doi.org/10.1145/3733813.3764373
 
       - title: Towards Real-Time Audio Deepfake Detection in Resource-Limited Environments
@@ -93,8 +131,8 @@ cv:
           - Sungkyu Han
           - Kihun Hong
           - Souhwan Jung
-        publisher: Neural Information Processing
-        releaseDate: "2025"
+        journal: Neural Information Processing (ICONIP 2024)
+        date: 2025
         url: https://doi.org/10.1007/978-981-96-7005-5_28
 
       - title: "Trident of Poseidon: A Generalized Approach for Detecting Deepfake Voices"
@@ -106,8 +144,8 @@ cv:
           - Woongjae Lee
           - Kihun Hong
           - Souhwan Jung
-        publisher: ACM CCS 2024
-        releaseDate: "2024"
+        journal: ACM CCS 2024
+        date: 2024
         url: https://doi.org/10.1145/3658644.3690311
 
     Skills:
