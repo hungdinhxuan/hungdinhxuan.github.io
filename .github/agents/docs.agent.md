@@ -39,7 +39,7 @@ You are a documentation specialist for the al-folio Jekyll theme project.
   - `_bibliography/` – BibTeX files for publications
   - `assets/` – Static assets:
     - `assets/json/` – JSON files (resume.json in JSONResume format, table_data.json)
-    - `assets/rendercv/` – RenderCV configuration files and generated PDFs
+    - `assets/rendercv/` – CV PDF download path
     - `assets/img/`, `assets/pdf/` – Images and PDFs
     - `assets/css/`, `assets/js/` – Custom stylesheets and scripts
     - `assets/fonts/`, `assets/webfonts/` – Font files
@@ -79,7 +79,7 @@ You are a documentation specialist for the al-folio Jekyll theme project.
 
 - Reference well-documented configuration files rather than repeating their content
 - Example: "Configure your deployment settings in `_config.yml`. For Docker deployment, see `docker-compose.yml`"
-- When explaining CV features, point to both data sources: "The CV page is generated from `_data/cv.yml` (RenderCV format) or `assets/json/resume.json` (JSONResume format), which are kept in sync. A GitHub Actions workflow automatically generates a PDF from the RenderCV data."
+- When explaining CV features, point to both data sources: "The CV page is generated from `_data/cv.yml` (RenderCV format) or `assets/json/resume.json` (JSONResume format), which are kept in sync. GitHub Actions builds the CurVe PDF from `_data/cv.yml`."
 
 **Avoid UI descriptions:**
 

@@ -25,7 +25,7 @@ Here we will give you some tips on how to customize the website. One important t
     - [RenderCV Format (Recommended)](#rendercv-format-recommended)
     - [JSONResume Format](#jsonresume-format)
     - [Using Both Formats Simultaneously](#using-both-formats-simultaneously)
-    - [Automatic PDF Generation (RenderCV only)](#automatic-pdf-generation-rendercv-only)
+    - [Automatic PDF Generation](#automatic-pdf-generation)
   - [Modifying the user and repository information](#modifying-the-user-and-repository-information)
     - [Configuring external service URLs](#configuring-external-service-urls)
   - [Creating new pages](#creating-new-pages)
@@ -324,15 +324,12 @@ Your CV can be created using one of two formats. Choose the format that works be
 
 ### RenderCV Format (Recommended)
 
-[`_data/cv.yml`](_data/cv.yml) uses the [RenderCV](https://rendercv.com/) YAML format, which is human-readable and designed specifically for generating professional resumes. This format also enables optional automatic PDF generation via GitHub Actions.
+[`_data/cv.yml`](_data/cv.yml) uses the [RenderCV](https://rendercv.com/) YAML format, which is human-readable and designed specifically for generating professional resumes. The CV page and its CurVe PDF both read this file.
 
 **If you choose this format:**
 
 1. Edit your CV data in [`_data/cv.yml`](_data/cv.yml)
-2. Optionally customize how the PDF is styled by editing:
-   - [`assets/rendercv/design.yaml`](assets/rendercv/design.yaml) — Design and styling
-   - [`assets/rendercv/locale.yaml`](assets/rendercv/locale.yaml) — Localization and formatting
-   - [`assets/rendercv/settings.yaml`](assets/rendercv/settings.yaml) — RenderCV settings
+2. Customize the PDF layout in [`cv_latex/cv-llt.tex`](cv_latex/cv-llt.tex) and [`cv_latex/settings.sty`](cv_latex/settings.sty).
 3. To display only this format, delete [`assets/json/resume.json`](assets/json/resume.json) (optional)
 
 ### JSONResume Format
@@ -357,7 +354,7 @@ cv_format: rendercv # options: rendercv or jsonresume
 
 Change `rendercv` to `jsonresume` to display the JSONResume format instead.
 
-### Automatic PDF Generation (RenderCV only)
+### Automatic PDF Generation
 
 Edit [`_data/cv.yml`](_data/cv.yml) to update both the CV page and its PDF. The [Deploy site workflow](.github/workflows/deploy.yml) builds the PDF from this file before publishing the site and checks Google Scholar for new CV publications on Mondays. To run the Scholar update manually, select **Fetch new Google Scholar publications before deploying** when running the workflow.
 
@@ -368,14 +365,14 @@ Set the `cv_pdf` variable in the frontmatter of [`_pages/cv.md`](_pages/cv.md) t
 ```yaml
 ---
 layout: cv
-cv_pdf: /assets/rendercv/rendercv_output/CV.pdf
+cv_pdf: /assets/rendercv/rendercv_output/Dinh_Xuan_Hung_CV.pdf
 cv_format: rendercv
 ---
 ```
 
-This will add a download button on your CV page that links to the PDF. (The exact filename depends on your RenderCV settings—check the output directory after the first workflow run to see the generated PDF name.)
+This adds a PDF download button to the CV page.
 
-To generate the PDF locally, install the Python dependencies in `requirements.txt` and run `bash bin/render_cv.sh` from the repository root. The script updates the RenderCV output and the older download paths at `assets/pdf/new-cv.pdf` and `cv_latex/new-cv.pdf`.
+To generate the PDF locally, install the Python dependencies in `requirements.txt` and run `bash bin/render_cv.sh` from the repository root. The script uses `latexmk` and Biber from TeX Live, or Docker if `latexmk` is unavailable. It writes the same PDF to the CV page's download path, `assets/pdf/new-cv.pdf`, and `cv_latex/new-cv.pdf`.
 
 ## Modifying the user and repository information
 

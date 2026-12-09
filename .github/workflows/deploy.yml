@@ -21,7 +21,11 @@ on:
       - "Gemfile.lock"
       - "requirements.txt"
       - "bin/render_cv.sh"
+      - "bin/prepare_cv_latex.py"
       - "bin/update_scholar_cv.py"
+      - "cv_latex/*.tex"
+      - "cv_latex/*.sty"
+      - "cv_latex/photo.jpg"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -53,7 +57,11 @@ on:
       - "Gemfile.lock"
       - "requirements.txt"
       - "bin/render_cv.sh"
+      - "bin/prepare_cv_latex.py"
       - "bin/update_scholar_cv.py"
+      - "cv_latex/*.tex"
+      - "cv_latex/*.sty"
+      - "cv_latex/photo.jpg"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -112,6 +120,8 @@ jobs:
             npx prettier --write _data/cv.yml
           fi
       - name: Build CV PDF
+        env:
+          CV_TEXLIVE_IMAGE: ghcr.io/xu-cheng/texlive-alpine:latest
         run: bash bin/render_cv.sh
       - name: Upload CV PDF
         uses: actions/upload-artifact@v4

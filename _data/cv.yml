@@ -3,6 +3,9 @@ cv:
   email: hungdx@soongsil.ac.kr
   location: Seoul, Korea
   website: https://hungdx.com/
+  pdf_header:
+    name: Dinh Xuan Hung
+    phone: "+821057193956"
 
   social_networks:
     - network: GitHub
@@ -57,6 +60,7 @@ cv:
           - Thien-Phuc Doan
           - Souhwan Jung
         journal: IEEE Access
+        category: journal
         date: 2026
         url: https://doi.org/10.1109/ACCESS.2026.3757176
         scholar_id: Zph67rFs4hoC
@@ -68,6 +72,9 @@ cv:
           - Thien-Phuc Doan
           - Souhwan Jung
         journal: IEEE Access
+        category: journal
+        volume: 14
+        pages: 142078--142090
         date: 2026
         url: https://doi.org/10.1109/ACCESS.2026.3732510
         scholar_id: 3fE2CSJIrl8C
@@ -83,6 +90,9 @@ cv:
           - Thien-Phuc Doan
           - Souhwan Jung
         journal: ICASSP 2026
+        category: conference
+        booktitle: ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+        pages: 21901--21903
         date: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11461701
         scholar_id: 8k81kl-MbHgC
@@ -94,6 +104,9 @@ cv:
           - Thien-Phuc Doan
           - Souhwan Jung
         journal: ICASSP 2026
+        category: conference
+        booktitle: ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+        pages: 16257--16261
         date: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11463424
         scholar_id: 5nxA0vEk-isC
@@ -104,6 +117,7 @@ cv:
           - Kihun Hong
           - "**X. H. Dinh**"
         journal: US patent 12,763,079 B2 (application 18/817,317)
+        category: patent
         date: 2026
         url: https://patentsgazette.uspto.gov/week41/OG/html/1551-2/US12763079-20261013.html
         scholar_id: kNdYIx-mwKoC
@@ -114,6 +128,7 @@ cv:
           - Kihun Hong
           - "**X. H. Dinh**"
         journal: Korean patent application KR20260023259A
+        category: patent
         date: 2026
         url: https://patents.google.com/patent/KR20260023259A/en
         scholar_id: KlAtU1dfN6UC
@@ -127,6 +142,11 @@ cv:
           - SeongKyu Han
           - Souhwan Jung
         journal: 3D-Sec 2025
+        category: conference
+        series: 3D-Sec '25
+        publisher: Association for Computing Machinery
+        pages: 44--51
+        isbn: "9798400719028"
         date: 2025
         url: https://doi.org/10.1145/3733813.3764373
         scholar_id: hqOjcs7Dif8C
@@ -139,6 +159,11 @@ cv:
           - Kihun Hong
           - Souhwan Jung
         journal: Neural Information Processing (ICONIP 2024)
+        category: conference
+        booktitle: Neural Information Processing
+        publisher: Springer Nature Singapore
+        address: Singapore
+        pages: 409--422
         date: 2025
         url: https://doi.org/10.1007/978-981-96-7005-5_28
         scholar_id: UebtZRa9Y70C
@@ -153,6 +178,13 @@ cv:
           - Kihun Hong
           - Souhwan Jung
         journal: ACM CCS 2024
+        category: conference
+        booktitle: Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security
+        series: CCS '24
+        publisher: Association for Computing Machinery
+        location: Salt Lake City, UT, USA
+        pages: 2222--2235
+        isbn: "9798400706363"
         date: 2024
         url: https://doi.org/10.1145/3658644.3690311
         scholar_id: ufrVoPGSRksC

@@ -98,9 +98,7 @@ CV content in **RenderCV format** (recommended approach for generating professio
 **Key Files:**
 
 - [`_data/cv.yml`](_data/cv.yml) — Main CV content in RenderCV format
-- [`assets/rendercv/design.yaml`](assets/rendercv/design.yaml) — Design and styling customization
-- [`assets/rendercv/locale.yaml`](assets/rendercv/locale.yaml) — Localization and text formatting
-- [`assets/rendercv/settings.yaml`](assets/rendercv/settings.yaml) — RenderCV-specific settings
+- `cv_latex/cv-llt.tex` and `cv_latex/settings.sty` — CurVe template and PDF styles
 
 **Usage:** Rendered by `cv.liquid` layout on CV page; displayed in `about.liquid` on home page.
 

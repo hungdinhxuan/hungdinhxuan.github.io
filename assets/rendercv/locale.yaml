@@ -1,4 +1,0 @@
-# for more options, see https://docs.rendercv.com/user_guide/yaml_input_structure/locale/
-locale:
-  language: english
-  month_abbreviations: [Jan, Feb, Mar, Apr, May, June, July, Aug, Sep, Oct, Nov, Dec]

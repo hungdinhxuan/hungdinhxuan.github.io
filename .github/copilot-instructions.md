@@ -125,7 +125,7 @@ When making changes:
 
 - **deploy.yml** – Main deployment workflow (runs on push/PR to main/master)
   - Sets up Ruby 3.3 and Python 3.13
-  - Installs ImageMagick and Python dependencies, then renders the CV PDF from `_data/cv.yml`
+  - Installs ImageMagick and Python dependencies, then builds the CurVe LaTeX PDF from `_data/cv.yml`
   - Runs `bundle exec jekyll build` with JEKYLL_ENV=production
   - Runs purgecss for CSS optimization
   - Commits built site to gh-pages branch

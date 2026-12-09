@@ -46,7 +46,7 @@ You are an expert customization assistant for the al-folio Jekyll academic websi
     - `assets/img/` – Images and profile pictures
     - `assets/pdf/` – PDF files (papers, posters, slides, etc.)
     - `assets/json/` – JSON files (resume.json in JSONResume format, table_data.json)
-    - `assets/rendercv/` – RenderCV configuration and generated PDFs
+    - `assets/rendercv/` – CV PDF download path
     - `assets/css/`, `assets/js/` – Custom stylesheets and scripts
     - `assets/bibliography/` – BibTeX-related assets
     - `assets/fonts/`, `assets/webfonts/` – Font files
@@ -188,10 +188,10 @@ npx prettier . --write
 
 ### 4. CV/Resume
 
-**Files:** `_data/cv.yml` (RenderCV format), `assets/json/resume.json` (JSONResume format), `assets/rendercv/` (configuration)
+**Files:** `_data/cv.yml` (RenderCV format), `assets/json/resume.json` (JSONResume format), `cv_latex/cv-llt.tex` and `cv_latex/settings.sty` (PDF layout)
 
 - **Choose your format:** Users can maintain either RenderCV (`_data/cv.yml`) or JSONResume (`assets/json/resume.json`), or both simultaneously
-- **RenderCV (recommended):** Human-readable YAML format with automatic PDF generation via GitHub Actions, customizable styling via `assets/rendercv/` config files (`design.yaml`, `locale.yaml`, `settings.yaml`)
+- **RenderCV (recommended):** YAML format used by the CV page and the CurVe PDF build
 - **JSONResume:** Standard JSON format compatible with other tools and services
 - **Using both formats:** Users can keep both files and switch which one displays using the `cv_format` frontmatter variable in `_pages/cv.md` (options: `rendercv` or `jsonresume`)
 - **Single format:** To use only one format, optionally delete the unused file (both are supported equally well)
