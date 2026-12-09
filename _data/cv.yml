@@ -18,8 +18,8 @@ cv:
         location: Seoul, Korea
         area: ""
         degree: "Master of Science (M.Sc.)"
-        start_date: "2023"
-        end_date: "2025"
+        start_date: "2023-09"
+        end_date: "2025-09"
         highlights:
           - "Thesis: A Study on Performance Optimization for On-Device Audio Deepfake Detection."
 
