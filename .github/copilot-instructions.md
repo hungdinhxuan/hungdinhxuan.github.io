@@ -124,8 +124,8 @@ When making changes:
 ### GitHub Workflows (in `.github/workflows/`)
 
 - **deploy.yml** – Main deployment workflow (runs on push/PR to main/master)
-  - Sets up Ruby 3.3.5, Python 3.13
-  - Installs imagemagick, nbconvert
+  - Sets up Ruby 3.3 and Python 3.13
+  - Installs ImageMagick and Python dependencies, then renders the CV PDF from `_data/cv.yml`
   - Runs `bundle exec jekyll build` with JEKYLL_ENV=production
   - Runs purgecss for CSS optimization
   - Commits built site to gh-pages branch
@@ -139,7 +139,6 @@ When making changes:
 - **axe.yml** – Accessibility testing
 - **codeql.yml** – Security scanning
 - **update-citations.yml** – Automatic citation updates
-- **render-cv.yml** – CV rendering from RenderCV format
 
 ### Pre-commit Requirements
 

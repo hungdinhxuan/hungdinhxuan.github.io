@@ -1,6 +1,8 @@
 name: Deploy site
 
 on:
+  schedule:
+    - cron: "0 0 * * 1"
   push:
     branches:
       - master
@@ -17,6 +19,9 @@ on:
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"
+      - "requirements.txt"
+      - "bin/render_cv.sh"
+      - "bin/update_scholar_cv.py"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -46,6 +51,9 @@ on:
       - "**.yml"
       - "Gemfile"
       - "Gemfile.lock"
+      - "requirements.txt"
+      - "bin/render_cv.sh"
+      - "bin/update_scholar_cv.py"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -60,9 +68,17 @@ on:
       - "!INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+    inputs:
+      update_scholar:
+        description: Fetch new Google Scholar publications before deploying
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+
+concurrency:
+  group: deploy-site-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
 
 jobs:
   deploy:
@@ -71,6 +87,8 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.sha || github.ref }}
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
@@ -81,6 +99,26 @@ jobs:
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
+      - name: Install Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Update CV publications from Google Scholar
+        if: github.event_name == 'schedule' || inputs.update_scholar == true
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: |
+          python bin/update_scholar_cv.py
+          if ! git diff --quiet -- _data/cv.yml; then
+            npm ci
+            npx prettier --write _data/cv.yml
+          fi
+      - name: Build CV PDF
+        run: bash bin/render_cv.sh
+      - name: Upload CV PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: CV PDF
+          path: assets/rendercv/rendercv_output/Dinh_Xuan_Hung_CV.pdf
+          if-no-files-found: error
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
         with:
@@ -91,13 +129,22 @@ jobs:
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
-          pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Commit updated CV data and downloads
+        if: github.event_name != 'pull_request'
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+          git add -- _data/cv.yml assets/rendercv/rendercv_output/Dinh_Xuan_Hung_CV.pdf assets/pdf/new-cv.pdf cv_latex/new-cv.pdf
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update CV data and PDF"
+            git push origin "HEAD:$GITHUB_REF"
+          fi
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4

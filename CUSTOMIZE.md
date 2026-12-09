@@ -359,7 +359,7 @@ Change `rendercv` to `jsonresume` to display the JSONResume format instead.
 
 ### Automatic PDF Generation (RenderCV only)
 
-If you use the RenderCV format, a GitHub Actions workflow can automatically generate a PDF version of your CV whenever you push changes to [`_data/cv.yml`](_data/cv.yml). The PDF is saved to `assets/rendercv/rendercv_output/`.
+Edit [`_data/cv.yml`](_data/cv.yml) to update both the CV page and its PDF. The [Deploy site workflow](.github/workflows/deploy.yml) builds the PDF from this file before publishing the site and checks Google Scholar for new CV publications on Mondays. To run the Scholar update manually, select **Fetch new Google Scholar publications before deploying** when running the workflow.
 
 **To link the auto-generated PDF to your CV page:**
 
@@ -375,9 +375,7 @@ cv_format: rendercv
 
 This will add a download button on your CV page that links to the PDF. (The exact filename depends on your RenderCV settings—check the output directory after the first workflow run to see the generated PDF name.)
 
-**To disable automatic PDF generation:**
-
-Delete or comment out the [`.github/workflows/render-cv.yml`](.github/workflows/render-cv.yml) workflow file.
+To generate the PDF locally, install the Python dependencies in `requirements.txt` and run `bash bin/render_cv.sh` from the repository root. The script updates the RenderCV output and the older download paths at `assets/pdf/new-cv.pdf` and `cv_latex/new-cv.pdf`.
 
 ## Modifying the user and repository information
 

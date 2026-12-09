@@ -59,6 +59,7 @@ cv:
         journal: IEEE Access
         date: 2026
         url: https://doi.org/10.1109/ACCESS.2026.3757176
+        scholar_id: Zph67rFs4hoC
 
       - title: Early-Reflection Wiener Filter and Spectral Subtraction for Replay-Resilient Audio Deepfake Detection
         authors:
@@ -69,6 +70,7 @@ cv:
         journal: IEEE Access
         date: 2026
         url: https://doi.org/10.1109/ACCESS.2026.3732510
+        scholar_id: 3fE2CSJIrl8C
 
       - title: "Robust SASV System in Real-World Scenarios: A Fusion Approach for the WildSpoof Challenge"
         authors:
@@ -83,6 +85,7 @@ cv:
         journal: ICASSP 2026
         date: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11461701
+        scholar_id: 8k81kl-MbHgC
 
       - title: "Dynamic Noise-Aware Multi Lora Framework Towards Real-World Audio Deepfake Detection"
         authors:
@@ -93,24 +96,27 @@ cv:
         journal: ICASSP 2026
         date: 2026
         url: https://doi.org/10.1109/ICASSP55912.2026.11463424
+        scholar_id: 5nxA0vEk-isC
 
       - title: Method, device and system for real-time synthetic speech detection in a resource-constrained environment
         authors:
           - Souhwan Jung
           - Kihun Hong
-          - "**Xuan Hung Dinh**"
+          - "**X. H. Dinh**"
         journal: US patent 12,763,079 B2 (application 18/817,317)
         date: 2026
         url: https://patentsgazette.uspto.gov/week41/OG/html/1551-2/US12763079-20261013.html
+        scholar_id: kNdYIx-mwKoC
 
       - title: Method, device and system for real-time synthetic speech detection in a resource-constrained environment
         authors:
           - Souhwan Jung
           - Kihun Hong
-          - "**Xuan Hung Dinh**"
+          - "**X. H. Dinh**"
         journal: Korean patent application KR20260023259A
         date: 2026
         url: https://patents.google.com/patent/KR20260023259A/en
+        scholar_id: KlAtU1dfN6UC
 
       - title: "Defending Speaker Verification Against Deepfake: A Multi-Step Approach"
         authors:
@@ -123,6 +129,7 @@ cv:
         journal: 3D-Sec 2025
         date: 2025
         url: https://doi.org/10.1145/3733813.3764373
+        scholar_id: hqOjcs7Dif8C
 
       - title: Towards Real-Time Audio Deepfake Detection in Resource-Limited Environments
         authors:
@@ -134,6 +141,7 @@ cv:
         journal: Neural Information Processing (ICONIP 2024)
         date: 2025
         url: https://doi.org/10.1007/978-981-96-7005-5_28
+        scholar_id: UebtZRa9Y70C
 
       - title: "Trident of Poseidon: A Generalized Approach for Detecting Deepfake Voices"
         authors:
@@ -147,6 +155,7 @@ cv:
         journal: ACM CCS 2024
         date: 2024
         url: https://doi.org/10.1145/3658644.3690311
+        scholar_id: ufrVoPGSRksC
 
     Skills:
       - label: Coding

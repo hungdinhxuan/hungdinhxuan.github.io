@@ -104,7 +104,7 @@ CV content in **RenderCV format** (recommended approach for generating professio
 
 **Usage:** Rendered by `cv.liquid` layout on CV page; displayed in `about.liquid` on home page.
 
-**Automatic PDF Generation:** When using RenderCV format, a GitHub Actions workflow (`render-cv.yml`) automatically generates a PDF version whenever you push changes to `_data/cv.yml`. The generated PDF is saved to `assets/rendercv/rendercv_output/` and can be linked via `cv_pdf` setting in `_config.yml`.
+**Automatic PDF generation:** The `deploy.yml` workflow builds the PDF from `_data/cv.yml` before publishing the CV page. The `cv_pdf` field in `_pages/cv.md` points to the generated PDF under `assets/rendercv/rendercv_output/`.
 
 **Alternative Format (JSONResume):** For an alternative format, see `assets/json/resume.json` which uses the [JSONResume](https://jsonresume.org/) standard. Switch between formats using the `cv_format` frontmatter variable in `_pages/cv.md` (options: `rendercv` or `jsonresume`).
 
