@@ -1,0 +1,25 @@
+% CurVe CV based on the template by LianTze Lim (liantze@gmail.com).
+\documentclass[a4paper,skipsamekey,11pt,english]{curve}
+
+% Google Scholar records can contain Korean titles and author names.
+\usepackage{kotex}
+\PassOptionsToPackage{style=ieee,sorting=none,defernumbers=true,maxbibnames=6,minbibnames=3}{biblatex}
+\usepackage{settings}
+
+\usepackage[T1]{fontenc}
+\usepackage[p,osf,swashQ]{cochineal}
+\usepackage{cabin}
+\usepackage[varqu,varl,scale=0.9]{zi4}
+
+\DefineBibliographyStrings{english}{url={\textsc{url}}}
+\addbibresource{cv-publications.bib}
+\input{cv-header}
+\rightheader{~}
+\photo[r]{photo}
+\photoscale{0.13}
+\title{Curriculum Vitae}
+
+\begin{document}
+\makeheaders[c]
+\input{cv-body}
+\end{document}
